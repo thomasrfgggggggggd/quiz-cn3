@@ -30,7 +30,15 @@ s'affiche. À la fin, le programme donne le score sur 8.
 Ouvrir un terminal dans le dossier du projet et taper cette commande.
 
 ```
-python quiz.py
+python src/quiz.py
 ```
 
-Sous Windows, on peut aussi utiliser `py quiz.py` si le lanceur Python est installé.
+Sous Windows, on peut aussi utiliser `py src/quiz.py` si le lanceur Python est installé.
+
+## Auteur et utilisation de l'IA
+
+Projet rendu par Thomas Billy (EPF, 2e année, groupe CA).
+
+Le code du quiz et les six premiers commits ont été réalisés par Codex (IA d'OpenAI).
+Le rangement dans `src`, cette mise à jour du README et le rapport ont été
+réalisés par Claude (IA d'Anthropic).
