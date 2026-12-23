@@ -10,6 +10,14 @@ questions = [
      "Un logiciel gratuit peut interdire la modification de son code."),
     ("On peut modifier le code d'un logiciel libre.", "v",
      "Le logiciel libre donne le droit de modifier le code source."),
+    ("Get-ChildItem affiche les fichiers et dossiers du répertoire courant.", "v",
+     "Sans argument, Get-ChildItem liste le contenu du dossier courant."),
+    ("Get-Content supprime un fichier.", "f",
+     "Get-Content sert à lire le contenu du fichier."),
+    ("La commande git push envoie les commits vers un dépôt distant.", "v",
+     "Elle permet de partager les commits locaux avec le dépôt distant."),
+    ("Il faut être connecté à Internet pour faire un commit Git.", "f",
+     "Un commit est enregistré sur l'ordinateur, même hors ligne."),
 ]
 
 score = 0
